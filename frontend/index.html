@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>猜猜你是哪省人 · 地域直觉测验</title>
+    <style>
+      html, body { background: #fff3e2; margin: 0; }
+      #boot-fallback {
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: #6b4e42; text-align: center; padding: 38vh 24px 0; font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot-fallback">正在加载风物测验…</div></div>
+    <script>
+      window.addEventListener('error', function (e) {
+        var el = document.getElementById('boot-fallback');
+        if (el) el.textContent = '页面加载异常：' + (e.message || '请刷新重试');
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
